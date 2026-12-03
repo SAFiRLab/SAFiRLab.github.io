@@ -8,6 +8,8 @@ hero_links:
     url: https://www.louispetit.be/demo/rrt-rope-demo
   - text: Code
     url: https://github.com/SAFiRLab/rrt-rope
+  - text: OMPL
+    url: https://ompl.kavrakilab.org/classompl_1_1geometric_1_1PathSimplifier.html#a769875a6b05a77835ff0eaa2e948a221
   - text: Video
     url: https://www.youtube.com/watch?v=kB8-4TFNUO0
 authors:
