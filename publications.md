@@ -28,7 +28,7 @@ hero_image: /assets/photos/ICRA_talk.JPG
       {% endif %}
       {% if pub.links or pub.bibtex %}
       <div class="pub-links">
-        {% for link in pub.links %}<a class="button is-small is-safir" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>{% endfor %}
+        {% for link in pub.links %}{% if link.url contains '://' %}<a class="button is-small is-safir" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>{% else %}<a class="button is-small is-safir" href="{{ link.url | relative_url }}">{{ link.name }}</a>{% endif %}{% endfor %}
         {% if pub.bibtex %}
         <button type="button" class="button is-small is-safir" aria-expanded="false" aria-controls="bibtex-{{ forloop.index }}" data-bibtex-toggle>BibTeX</button>
         <button type="button" class="button is-small is-safir" aria-expanded="false" aria-controls="plain-{{ forloop.index }}" data-bibtex-toggle>Plain text</button>
